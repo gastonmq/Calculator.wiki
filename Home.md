@@ -17,10 +17,10 @@ You cant test the API with Postman and send more than two arguments.
 
 Scripts to test in Postman:
 (Post)
-http://localhost:7127/api/BasicOperations/Addition
-http://localhost:7127/api/BasicOperations/Substraction
-http://localhost:7127/api/BasicOperations/Multiplication
-http://localhost:7127/api/BasicOperations/Division
+https://localhost:7127/api/BasicOperations/Addition
+https://localhost:7127/api/BasicOperations/Substraction
+https://localhost:7127/api/BasicOperations/Multiplication
+https://localhost:7127/api/BasicOperations/Division
 
 Body:
 {
