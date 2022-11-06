@@ -1,6 +1,6 @@
 Welcome to the Calculator wiki!
 
-This application has been design by Strategy:
+This application has been design by Strategy pattern:
 
 (1.	Support the configuration of the result depends on the calculation and request of the client (For example, some types of clients should receive green font if the result is even, for odd - red).)
 If you want to send a font color you can add a font string to ResponseOperation class and send it in the response of the controller.
