@@ -1,5 +1,21 @@
 Welcome to the Calculator wiki!
 
+# UI:
+Version:
+@angular-devkit/architect       0.1402.8
+@angular-devkit/build-angular   14.2.8
+@angular-devkit/core            14.2.8
+@angular-devkit/schematics      14.2.8
+@angular/cdk                    14.2.6
+@angular/cli                    14.2.8
+@angular/material               14.2.6
+@schematics/angular             14.2.8
+rxjs                            7.5.7
+typescript                      4.7.4
+
+npm version: 14.15.5 (if have greater or lower use nvm)
+
+
 This application has been design by Strategy pattern:
 
 ## 1. Support the configuration of the result depends on the calculation and request of the client (For example, some types of clients should receive green font if the result is even, for odd - red).)
