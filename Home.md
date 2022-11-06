@@ -13,7 +13,7 @@ Version:
 * rxjs                            7.5.7
 * typescript                      4.7.4
 
-npm version: 14.15.5 (if have greater or lower use nvm)
+npm version: 14.15.5 (if have other version use nvm)
 
 
 This application has been design by Strategy pattern:
