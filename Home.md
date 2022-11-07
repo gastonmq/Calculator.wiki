@@ -44,3 +44,10 @@ Body:
 }
 
 The frontend is developed to send two arguments.
+
+## Controller:
+Why 4 Http Post? 
+Although code is repeated, I think it is the cleanest way to separate basic operations from complex operations. Another reason is because having One Http Post request making a switch, else or having a type in the request will be a mess if you want to modify or add a new basic operation. 
+If complex operations are needed it must be created in another controller
+
+
